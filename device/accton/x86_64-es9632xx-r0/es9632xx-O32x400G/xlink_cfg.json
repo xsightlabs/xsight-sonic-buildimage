@@ -42,5 +42,7 @@
   ],
  "ucode": "ucode.json",
 
- "tables_config": "xsw_auto_table_properties.json"
+ "tables_config": "xsw_auto_table_properties.json",
+
+ "xrt_config": "/etc/xsight/xrt_config.json"
 }

@@ -24,6 +24,9 @@ debs/
 
 RUN apt-get install -y gdb libpcap0.8 libjsoncpp25 libasan6 pciutils
 
+# Runtime deps of libxrt.so for the XRT backend xsai deb, same as docker-syncd-xsight
+RUN apt-get install -y libgrpc29 libprotobuf-c1
+
 COPY ["start.sh", "saiserver_start.sh", "/usr/bin/"]
 COPY ["files/syncd_init_common.sh", "/usr/bin/"]
 COPY ["supervisord.conf", "/etc/supervisor/conf.d/"]

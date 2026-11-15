@@ -31,6 +31,9 @@ debs/
 
 RUN apt-get install -y libjudy-dev libpcap0.8 libjsoncpp25 libasan6 pciutils
 
+# Runtime deps of libxrt.so for the XRT backend xsai deb
+RUN apt-get install -y libgrpc29 libprotobuf-c1
+
 RUN echo "THRIFT build evironment install"
 RUN apt-get update && apt-get install -y \
     automake \

@@ -1,0 +1,13 @@
+{
+ "ucode": "ucode.json",
+ "driver": "xdrv_config.json",
+ "serdes_config": "serdes_config.json",
+ "fixed_tables_config": [
+  "/etc/xsight/xrt_port.json",
+  "/etc/xsight/xrt_device.json",
+  "/etc/xsight/xrt_itg.json",
+  "/etc/xsight/xrt_tcam_descriptor.json"
+ ],
+ "user_tables_frontend": "/etc/xsight/xrt_user_frontend.json",
+ "user_tables_backend": "/etc/xsight/xrt_user_backend.json"
+}
