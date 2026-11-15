@@ -46,5 +46,7 @@
 
  "serdes_config": "serdes_config.json",
 
- "tables_config": "xsw_auto_table_properties.json"
+ "tables_config": "xsw_auto_table_properties.json",
+
+ "xrt_config": "/etc/xsight/xrt_config.json"
 }

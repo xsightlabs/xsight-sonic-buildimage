@@ -17,6 +17,9 @@ debs/
 
 RUN apt-get install -y libjudy-dev libpcap0.8 libjsoncpp24 libasan5 pciutils
 
+# Runtime deps of libxrt.so for the XRT backend xsai deb
+RUN apt-get install -y libgrpc29 libprotobuf-c1
+
 {{ install_debian_packages(docker_syncd_xsight_debs.split(' ')) }}
 
 COPY ["supervisord.conf", "/etc/supervisor/conf.d/"]
