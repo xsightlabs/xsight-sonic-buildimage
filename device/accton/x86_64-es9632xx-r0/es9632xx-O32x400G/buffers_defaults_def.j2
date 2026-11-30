@@ -1,6 +1,6 @@
 {%- set default_cable = '5m' %}
-{% set ingress_pool_size = '8493465' %}
-{% set dummy_egress_pool_size = '8493465' %}
+{% set ingress_pool_size = '26843520' %}
+{% set dummy_egress_pool_size = '26843520' %}
 
 {%- macro generate_buffer_pool_and_profiles() %}
     "BUFFER_POOL": {
@@ -18,14 +18,14 @@
     "BUFFER_PROFILE": {
         "ingress_lossless_profile": {
             "pool":"ingress_lossless_pool",
-            "xon": "18432",
-            "xoff": "40560",
-            "size":"41808",
+            "xon": "0",
+            "xoff": "0",
+            "size":"47104",
             "dynamic_th":"0"
         },
         "ingress_lossy_profile": {
             "pool":"ingress_lossless_pool",
-            "size":"3584",
+            "size":"0",
             "dynamic_th":"3"
         },
         "dummy_egress_profile": {
